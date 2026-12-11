@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-588 hourly samples between 2026-10-28 and 2026-12-10, 10,684,933 measurements at stops, 555,451 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+589 hourly samples between 2026-10-28 and 2026-12-11, 10,684,933 measurements at stops, 555,451 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -34,8 +34,8 @@
 | K78 | Team Pennine | -0.1 | 6.4% | 41.8% | 51.7% | 35 |
 | 42 | First Leeds | 0.1 | 7.7% | 30.4% | 61.9% | 5727 |
 | WF1 | Arriva Yorkshire | 0.2 | 4.5% | 33.9% | 61.6% | 55 |
-| 97A | Globe Holidays | 0.3 | 6.4% | 35.3% | 58.4% | 70 |
 | 208 | Stagecoach Yorkshire | 0.3 | 21.3% | 45.9% | 32.8% | 151 |
+| 97A | Globe Holidays | 0.3 | 6.4% | 35.3% | 58.4% | 70 |
 
 ## By operator
 
