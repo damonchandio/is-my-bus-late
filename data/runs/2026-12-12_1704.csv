@@ -1,0 +1,196 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+X11,First Bradford,129,6,1364.0,0,32,97,25.0
+301,"First Halifax, Calder Valley & Huddersfield",73,4,22687.0,37,1,35,363.0
+608,First Bradford,113,5,9246.0,12,12,89,78.0
+3A,First Leeds,140,7,-856.0,22,65,53,-42.0
+72,First Bradford,337,16,46074.0,44,24,269,96.0
+637,First Bradford,72,6,6294.0,4,1,67,77.5
+308,"First Halifax, Calder Valley & Huddersfield",74,2,5866.0,0,0,74,71.5
+306,"First Halifax, Calder Valley & Huddersfield",77,4,14054.0,7,1,69,198.0
+T2,TLC Travel,7,1,-301.0,0,4,3,-82.0
+T4,TLC Travel,9,1,31.0,0,0,9,22.0
+596,TLC Travel,3,1,200.0,0,0,3,74.0
+112,East Yorkshire,26,2,2125.0,0,0,26,87.0
+615,East Yorkshire,55,3,22204.0,31,0,24,425.0
+618,First Bradford,149,5,15776.0,30,21,98,31.0
+549,"First Halifax, Calder Valley & Huddersfield",146,6,57883.0,76,10,60,317.5
+H3,Stotts Coaches,12,1,2829.0,2,0,10,243.5
+387,"First Halifax, Calder Valley & Huddersfield",22,2,4238.0,3,1,18,212.5
+7S,First Leeds,75,5,8319.0,0,7,68,124.0
+X6,First Bradford,109,12,-1489.0,6,36,67,37.0
+4,First Leeds,146,7,-6245.0,0,61,85,-38.0
+15,First Leeds,92,6,2331.0,2,25,65,15.0
+37,York Pullman,1,1,519.0,1,0,0,519.0
+580,Kirkby Lonsdale Coaches,2,2,223.0,0,0,2,111.5
+74,First Leeds,79,3,1974.0,5,13,61,25.0
+23,First Leeds,269,12,49665.0,71,29,169,129.0
+591,First Halifax,117,5,23931.0,35,4,78,122.0
+57,Stagecoach Yorkshire,79,5,7139.0,2,6,71,91.0
+66,Stagecoach Yorkshire,44,4,12014.0,8,12,24,50.0
+X17,Stagecoach Yorkshire,10,2,16970.0,10,0,0,1735.0
+38,Stagecoach Yorkshire,74,4,-326.0,1,23,50,24.0
+H2,Stotts Coaches,2,1,414.0,0,0,2,207.0
+33,First Leeds,162,7,40416.0,52,9,101,155.0
+576,First Halifax,259,13,6131.0,2,41,216,20.0
+X63,"First Halifax, Calder Valley & Huddersfield",213,13,29692.0,42,10,161,128.0
+511,First Halifax,33,2,9244.0,12,0,21,133.0
+513,First Halifax,32,1,41048.0,30,0,2,1368.5
+X70,Connexions Buses,9,2,4047.0,8,0,1,358.0
+510,First Halifax,28,2,19290.0,20,0,8,662.5
+22,Connexions Buses,6,1,-2435.0,0,6,0,-396.5
+38,First Leeds,114,6,-198.0,0,27,87,-23.5
+13,First Leeds,166,8,-7982.0,4,80,82,-46.0
+11,Stagecoach Yorkshire,64,4,18022.0,34,5,25,314.5
+20,Stagecoach Yorkshire,34,2,2926.0,3,4,27,29.5
+59,Stagecoach Yorkshire,89,5,3218.0,2,5,82,19.0
+67,Stagecoach Yorkshire,9,1,2424.0,4,0,5,271.0
+X19,Stagecoach Yorkshire,30,4,15579.0,15,0,15,293.0
+579,First Halifax,91,3,4378.0,1,13,77,27.0
+42,First Leeds,283,13,21605.0,31,50,202,66.0
+49,First Leeds,294,12,53934.0,72,32,190,105.0
+86,First Leeds,65,4,343.0,0,9,56,-13.0
+91,First Leeds,169,6,35696.0,45,25,99,85.0
+901,TLC Travel,22,1,-126.0,0,3,19,10.0
+PR1,First Leeds,26,4,-2775.0,0,14,12,-92.0
+316,"First Halifax, Calder Valley & Huddersfield",65,2,5690.0,2,4,59,84.0
+314,"First Halifax, Calder Valley & Huddersfield",69,4,18061.0,33,3,33,295.0
+328,"First Halifax, Calder Valley & Huddersfield",219,10,9056.0,11,45,163,60.0
+626,First Bradford,70,4,13534.0,8,2,60,87.5
+213,East Yorkshire,85,4,44620.0,32,16,37,98.0
+612,First Bradford,184,11,37511.0,47,15,122,92.0
+212,East Yorkshire,116,4,27245.0,29,17,70,89.0
+678,TLC Travel,16,2,1143.0,0,0,16,79.5
+660,TLC Travel,85,4,7919.0,25,22,38,13.0
+371,"First Halifax, Calder Valley & Huddersfield",106,6,2736.0,0,9,97,27.0
+64,Connexions Buses,78,4,5129.0,2,9,67,78.5
+671,First Bradford,72,4,5676.0,4,18,50,87.5
+501,First Halifax,243,13,100420.0,118,1,124,258.0
+16,First Leeds,393,14,96562.0,86,83,224,28.0
+47,First Leeds,71,2,-397.0,0,16,55,12.0
+12,Stagecoach Yorkshire,48,3,3490.0,12,19,17,-5.5
+219,Stagecoach Yorkshire,62,5,58943.0,33,10,19,1183.0
+217,Stagecoach Yorkshire,37,4,-7283.0,0,27,10,-208.0
+680,First Bradford,89,2,12416.0,4,0,85,134.0
+28,First Leeds,79,4,16038.0,24,11,44,206.0
+1,Stagecoach Yorkshire,75,4,23873.0,34,10,31,210.0
+384,Stotts Coaches,23,1,1548.0,0,4,19,81.0
+H1,Stotts Coaches,12,1,1364.0,0,0,12,105.0
+911,Stotts Coaches,39,1,14728.0,8,3,28,79.0
+394,Stotts Coaches,30,2,917.0,0,11,19,20.0
+335,Stotts Coaches,46,2,3715.0,2,0,44,34.5
+H5,Stotts Coaches,22,1,1275.0,2,6,14,-18.5
+H6,Stotts Coaches,13,2,-19.0,0,4,9,24.0
+27B,Stagecoach Yorkshire,35,4,30735.0,24,1,10,500.0
+55,First Leeds,38,1,6253.0,4,0,34,149.0
+PR3,First Leeds,32,4,977.0,2,9,21,33.5
+537,"First Halifax, Calder Valley & Huddersfield",70,4,14687.0,26,0,44,146.5
+542,First Halifax,63,4,10415.0,13,3,47,205.0
+512,First Halifax,64,3,1892.0,0,12,52,30.5
+39,Globe Coaches,29,1,532.0,1,12,16,75.0
+12,First Leeds,324,13,5944.0,33,120,171,9.0
+27,First Leeds,154,6,35294.0,51,5,98,145.5
+7,First Leeds,97,5,2987.0,3,14,80,23.0
+28,Stagecoach Yorkshire,78,5,11169.0,14,27,37,22.0
+27,Stagecoach Yorkshire,48,2,2930.0,4,13,31,84.0
+687,First Bradford,77,4,3381.0,1,2,74,27.0
+965,Connexions Buses,11,1,-92.0,0,2,9,-2.0
+40,First Leeds,155,10,45749.0,70,32,53,133.0
+22A,Stagecoach Yorkshire,38,2,28686.0,36,2,0,716.0
+372,"First Halifax, Calder Valley & Huddersfield",121,5,8795.0,4,6,111,31.0
+356,"First Halifax, Calder Valley & Huddersfield",26,2,2912.0,1,1,24,146.5
+198,Globe Coaches,52,3,1217.0,1,9,42,12.0
+310,"First Halifax, Calder Valley & Huddersfield",57,4,11622.0,15,1,41,192.0
+56,First Leeds,481,18,57596.0,96,89,296,54.0
+607,First Bradford,97,6,111004.0,63,0,34,1530.0
+X84,First Leeds,146,6,41453.0,82,1,63,330.0
+548,First Halifax,51,3,55799.0,50,0,1,1230.0
+522,First Halifax,61,4,-2625.0,0,19,42,-26.0
+T1,TLC Travel,19,2,2419.0,3,0,16,66.0
+613,First Bradford,42,2,25339.0,42,0,0,570.0
+641,First Bradford,123,5,13444.0,13,14,96,82.0
+622,First Bradford,90,5,1259.0,0,20,70,71.5
+59A,Stagecoach Yorkshire,24,1,2128.0,0,2,22,139.0
+571,East Yorkshire,107,7,35997.0,17,13,77,33.0
+642,First Bradford,64,5,9745.0,6,0,58,137.0
+116,First Leeds,127,4,52991.0,94,0,33,444.0
+619,East Yorkshire,81,4,2838.0,5,15,61,22.0
+617,First Bradford,133,5,15506.0,24,43,66,-31.0
+620,First Bradford,99,5,4659.0,5,23,71,97.0
+324,"First Halifax, Calder Valley & Huddersfield",153,10,16828.0,16,2,135,83.0
+19,First Leeds,110,4,31875.0,43,0,67,195.0
+378,TLC Travel,51,2,-432.0,0,9,42,16.0
+9C,Squarepeg,64,3,375.0,0,12,52,7.5
+75,First Leeds,86,3,3220.0,1,4,81,25.5
+24,First Leeds,247,13,32482.0,44,30,173,91.0
+21,Stagecoach Yorkshire,31,3,838.0,2,8,21,-33.0
+6,Stagecoach Yorkshire,71,4,20223.0,13,6,52,192.0
+361,First South Yorkshire,21,3,6002.0,7,0,14,210.0
+22X,Stagecoach Yorkshire,102,7,16571.0,34,15,53,113.5
+67A,Stagecoach Yorkshire,25,2,14167.0,18,0,7,800.0
+358,"First Halifax, Calder Valley & Huddersfield",18,2,4253.0,2,0,16,193.0
+11,Connexions Buses,67,4,4846.0,17,23,27,23.0
+205,A Lyles and Son,43,3,12238.0,21,2,20,248.0
+39,First Leeds,89,6,5236.0,0,9,80,62.0
+370,"First Halifax, Calder Valley & Huddersfield",114,6,9502.0,6,2,106,38.5
+5,First Leeds,138,7,38722.0,66,13,59,250.5
+2,First Leeds,327,14,-22595.0,0,150,177,-47.0
+7A,First Leeds,98,5,4934.0,1,11,86,35.0
+900,TLC Travel,5,1,-552.0,0,3,2,-103.0
+95,Stagecoach Yorkshire,74,5,8718.0,11,6,57,55.5
+226,Stagecoach Yorkshire,98,7,29608.0,44,25,29,150.0
+93,Stagecoach Yorkshire,37,3,3054.0,1,3,33,75.0
+14,First Leeds,110,6,8455.0,3,6,101,35.5
+508,First Halifax,88,4,19249.0,31,1,56,170.0
+595,TLC Travel,31,2,1866.0,0,0,31,71.0
+22C,Stagecoach Yorkshire,27,2,-1208.0,0,11,16,-31.0
+X1,First Halifax,132,10,53235.0,64,0,68,272.0
+184,Bee Network,90,4,5122.0,9,18,63,22.5
+382,"First Halifax, Calder Valley & Huddersfield",53,2,6123.0,4,0,49,89.0
+383,"First Halifax, Calder Valley & Huddersfield",120,7,17835.0,15,1,104,96.0
+590,First Halifax,149,4,23150.0,22,1,126,134.0
+351,First South Yorkshire,4,1,2399.0,4,0,0,573.5
+354,First South Yorkshire,15,4,3614.0,7,0,8,271.0
+50,First Leeds,205,8,8945.0,17,51,137,25.0
+302,"First Halifax, Calder Valley & Huddersfield",84,3,17153.0,31,2,51,257.5
+65,First Leeds,81,4,46541.0,67,0,14,558.0
+50A,First Leeds,224,8,23863.0,31,34,159,88.5
+19A,First Leeds,96,4,-1906.0,1,28,67,-31.5
+644,TLC Travel,23,1,12218.0,6,5,12,16.0
+686,First Bradford,123,6,45679.0,71,0,52,389.0
+681,First Bradford,105,7,17456.0,12,0,93,156.0
+521,First Halifax,126,6,-2866.0,1,29,96,16.0
+635,TLC Travel,25,2,14894.0,24,0,1,495.0
+640,First Bradford,117,4,2421.0,10,46,61,-32.0
+523,First Halifax,68,3,6515.0,0,8,60,136.0
+676,TLC Travel,72,3,59538.0,72,0,0,849.5
+112A,East Yorkshire,2,1,-258.0,0,2,0,-129.0
+633,East Yorkshire,127,7,4148.0,0,27,100,39.0
+616,East Yorkshire,93,4,11436.0,6,1,86,93.0
+94,Globe Holidays,14,2,-307.0,0,6,8,-20.0
+614,First Bradford,47,1,9149.0,14,1,32,238.0
+645,First Bradford,278,9,60676.0,105,44,129,153.0
+X52,Connexions Buses,18,3,8137.0,12,0,6,518.0
+656,TLC Travel,54,4,39448.0,42,2,10,787.0
+679,TLC Travel,15,2,515.0,0,0,15,32.0
+62,First Leeds,40,2,4263.0,2,2,36,133.5
+377,TLC Travel,28,2,1643.0,4,6,18,27.5
+602,TLC Travel,58,2,27312.0,21,20,17,67.5
+543,First Halifax,30,3,1976.0,1,4,25,45.0
+13A,First Leeds,178,8,-9860.0,0,89,89,-70.5
+4F,First Leeds,153,6,52429.0,61,12,80,96.0
+509,First Halifax,13,1,71.0,0,3,10,28.0
+203,Stagecoach Yorkshire,19,2,12761.0,14,0,5,808.0
+485,Globe Coaches,68,4,-5975.0,2,25,41,-30.5
+96,Globe Holidays,71,3,12070.0,22,8,41,90.0
+X20,Globe Coaches,19,2,447.0,5,10,4,-87.0
+9,Squarepeg,66,4,3286.0,1,13,52,73.5
+3,First Leeds,110,5,-13395.0,0,75,35,-101.0
+34,First Leeds,199,9,31987.0,45,2,152,128.0
+51,First Leeds,69,4,9287.0,3,3,63,148.0
+52,First Leeds,77,5,19311.0,33,1,43,261.0
+32,Stagecoach Yorkshire,62,6,34234.0,44,0,18,622.5
+592,First Halifax,70,2,19893.0,43,0,27,335.0
+205,TLC Travel,80,2,15192.0,33,7,40,136.5
+586,First Halifax,22,1,3031.0,0,0,22,145.0
+636,First Bradford,73,4,9024.0,12,1,60,86.0
+962,Connexions Buses,85,2,11566.0,16,28,41,83.0
