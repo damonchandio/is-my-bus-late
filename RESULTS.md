@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-614 hourly samples between 2026-10-28 and 2026-12-12, 10,994,043 measurements at stops, 571,461 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+615 hourly samples between 2026-10-28 and 2026-12-12, 10,994,066 measurements at stops, 571,463 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -14,13 +14,13 @@
 | ML2 | TLC Travel | 11.1 | 41.0% | 31.7% | 27.4% | 111 |
 | PS28 | The Keighley Bus Company | 9.6 | 57.6% | 0.8% | 41.6% | 48 |
 | 635 | TLC Travel | 9.0 | 58.1% | 6.6% | 35.2% | 482 |
-| X17 | Stagecoach Yorkshire | 8.8 | 57.7% | 4.7% | 37.7% | 757 |
 | 508 | First Halifax | 8.8 | 58.1% | 3.7% | 38.3% | 1927 |
+| X17 | Stagecoach Yorkshire | 8.8 | 57.7% | 4.7% | 37.7% | 757 |
 | WA1 | Arriva Yorkshire | 8.6 | 56.5% | 19.4% | 24.1% | 57 |
-| 478 | Globe Holidays | 8.5 | 68.7% | 12.1% | 19.3% | 140 |
-| 781 | Connexions Buses | 8.5 | 60.7% | 4.2% | 35.1% | 69 |
 | 615 | East Yorkshire | 8.5 | 53.6% | 4.6% | 41.9% | 1316 |
-| K85 | Team Pennine | 8.4 | 63.3% | 0.7% | 36.0% | 48 |
+| 781 | Connexions Buses | 8.5 | 60.7% | 4.2% | 35.1% | 69 |
+| 478 | Globe Holidays | 8.5 | 68.7% | 12.1% | 19.3% | 140 |
+| 395 | Stotts Coaches | 8.4 | 47.1% | 3.8% | 49.1% | 241 |
 
 ## The 10 most punctual routes
 
@@ -33,8 +33,8 @@
 | PR2 | First Leeds | -0.5 | 6.3% | 44.3% | 49.4% | 1584 |
 | C39 | Team Pennine | -0.3 | 10.2% | 45.8% | 44.1% | 37 |
 | K78 | Team Pennine | -0.1 | 6.4% | 41.8% | 51.7% | 35 |
-| 42 | First Leeds | 0.2 | 8.0% | 30.3% | 61.7% | 5961 |
 | WF1 | Arriva Yorkshire | 0.2 | 4.5% | 33.9% | 61.6% | 55 |
+| 42 | First Leeds | 0.2 | 8.0% | 30.3% | 61.7% | 5961 |
 | 97A | Globe Holidays | 0.3 | 6.4% | 35.3% | 58.4% | 70 |
 
 ## By operator
@@ -64,7 +64,7 @@
 | First Halifax | 62.4% | 26.9% | 39573 |
 | First Leeds | 62.7% | 20.1% | 150718 |
 | Stotts Coaches | 63.8% | 26.2% | 3286 |
-| First Bradford | 64.2% | 19.7% | 61915 |
+| First Bradford | 64.2% | 19.7% | 61917 |
 | The Harrogate Bus Company | 66.9% | 23.0% | 5792 |
 | Team Pennine | 67.9% | 22.6% | 18690 |
 | The Keighley Bus Company | 69.8% | 20.7% | 25258 |
