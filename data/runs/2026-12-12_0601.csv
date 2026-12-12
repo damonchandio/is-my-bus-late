@@ -1,0 +1,21 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+226,Stagecoach Yorkshire,13,1,17091.0,13,0,0,1342.0
+620,First Bradford,20,1,-3923.0,6,12,2,-604.5
+372,"First Halifax, Calder Valley & Huddersfield",41,2,1909.0,7,11,23,22.0
+22X,Stagecoach Yorkshire,8,1,-602.0,0,4,4,-77.0
+67A,Stagecoach Yorkshire,4,1,-1467.0,0,4,0,-369.0
+32,Stagecoach Yorkshire,12,1,101.0,0,2,10,12.0
+184,Bee Network,4,1,13416.0,4,0,0,3353.0
+383,"First Halifax, Calder Valley & Huddersfield",1,1,23.0,0,0,1,23.0
+633,East Yorkshire,29,1,2384.0,0,3,26,80.0
+94,Globe Holidays,16,1,7942.0,12,0,4,443.0
+28,Stagecoach Yorkshire,12,2,944.0,3,3,6,13.0
+27,Stagecoach Yorkshire,14,1,180.0,0,0,14,15.5
+353,First South Yorkshire,3,1,-152.0,0,1,2,-60.0
+28,First Leeds,14,1,4064.0,6,0,8,264.0
+11,Stagecoach Yorkshire,34,2,-670.0,2,9,23,-37.0
+59,Stagecoach Yorkshire,6,1,3498.0,6,0,0,583.0
+67,Stagecoach Yorkshire,4,1,380.0,0,0,4,110.0
+X19,Stagecoach Yorkshire,14,1,21792.0,14,0,0,1574.5
+72,First Bradford,37,1,5610.0,5,2,30,144.0
+57,Stagecoach Yorkshire,10,1,14187.0,10,0,0,1404.0
