@@ -1,0 +1,7 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+X1,First Halifax,20,1,1495.0,0,0,20,84.0
+59,Stagecoach Yorkshire,18,1,9384.0,18,0,0,503.0
+72,First Bradford,41,3,-636.0,4,13,24,86.0
+372,"First Halifax, Calder Valley & Huddersfield",23,1,-383.0,0,2,21,-34.0
+22X,Stagecoach Yorkshire,6,1,-480.0,0,3,3,-70.0
+67A,Stagecoach Yorkshire,9,1,424.0,0,0,9,23.0

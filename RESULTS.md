@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-615 hourly samples between 2026-10-28 and 2026-12-12, 10,994,066 measurements at stops, 571,463 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+616 hourly samples between 2026-10-28 and 2026-12-12, 10,994,183 measurements at stops, 571,471 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -17,9 +17,9 @@
 | 508 | First Halifax | 8.8 | 58.1% | 3.7% | 38.3% | 1927 |
 | X17 | Stagecoach Yorkshire | 8.8 | 57.7% | 4.7% | 37.7% | 757 |
 | WA1 | Arriva Yorkshire | 8.6 | 56.5% | 19.4% | 24.1% | 57 |
-| 615 | East Yorkshire | 8.5 | 53.6% | 4.6% | 41.9% | 1316 |
 | 781 | Connexions Buses | 8.5 | 60.7% | 4.2% | 35.1% | 69 |
 | 478 | Globe Holidays | 8.5 | 68.7% | 12.1% | 19.3% | 140 |
+| 615 | East Yorkshire | 8.5 | 53.6% | 4.6% | 41.9% | 1316 |
 | 395 | Stotts Coaches | 8.4 | 47.1% | 3.8% | 49.1% | 241 |
 
 ## The 10 most punctual routes
@@ -54,23 +54,23 @@
 | Globe Holidays | 55.4% | 22.3% | 2412 |
 | Arriva Yorkshire | 57.9% | 22.6% | 116842 |
 | Connexions Buses | 58.3% | 29.5% | 7771 |
-| Stagecoach Yorkshire | 58.3% | 25.8% | 39175 |
+| Stagecoach Yorkshire | 58.3% | 25.8% | 39178 |
 | TLC Travel | 58.8% | 29.5% | 17441 |
 | Stringers | 59.3% | 10.1% | 198 |
 | East Yorkshire | 60.1% | 28.1% | 13870 |
 | Station Coaches | 61.0% | 10.6% | 740 |
 | The Burnley Bus Company | 61.5% | 27.9% | 3249 |
 | First South Yorkshire | 62.0% | 34.3% | 3316 |
-| First Halifax | 62.4% | 26.9% | 39573 |
+| First Halifax | 62.4% | 26.9% | 39574 |
 | First Leeds | 62.7% | 20.1% | 150718 |
 | Stotts Coaches | 63.8% | 26.2% | 3286 |
-| First Bradford | 64.2% | 19.7% | 61917 |
+| First Bradford | 64.2% | 19.7% | 61920 |
 | The Harrogate Bus Company | 66.9% | 23.0% | 5792 |
 | Team Pennine | 67.9% | 22.6% | 18690 |
 | The Keighley Bus Company | 69.8% | 20.7% | 25258 |
 | Flyer | 71.2% | 16.8% | 4924 |
 | York Pullman | 71.8% | 9.7% | 254 |
-| First Halifax, Calder Valley & Huddersfield | 72.5% | 17.2% | 42692 |
+| First Halifax, Calder Valley & Huddersfield | 72.5% | 17.2% | 42693 |
 | 21 Transport | 81.8% | 11.3% | 158 |
 
 Typical minutes late = observation-weighted average of each hourly sample's median delay. Routes need 30 measured trips to appear. Source: DfT Bus Open Data Service (OGL v3.0).
