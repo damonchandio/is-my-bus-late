@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-637 hourly samples between 2026-10-28 and 2026-12-13, 11,246,185 measurements at stops, 584,876 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+638 hourly samples between 2026-10-28 and 2026-12-15, 11,246,185 measurements at stops, 584,876 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -13,8 +13,8 @@
 | 486 | SMT Bus and Coach Ltd | 11.2 | 71.4% | 2.4% | 26.2% | 52 |
 | ML2 | TLC Travel | 11.1 | 41.0% | 31.7% | 27.4% | 111 |
 | PS28 | The Keighley Bus Company | 9.6 | 57.6% | 0.8% | 41.6% | 48 |
-| X17 | Stagecoach Yorkshire | 9.2 | 58.5% | 4.5% | 37.0% | 789 |
 | 635 | TLC Travel | 9.2 | 58.5% | 6.6% | 34.9% | 500 |
+| X17 | Stagecoach Yorkshire | 9.2 | 58.5% | 4.5% | 37.0% | 789 |
 | 508 | First Halifax | 8.7 | 57.6% | 3.6% | 38.7% | 1989 |
 | WA1 | Arriva Yorkshire | 8.6 | 56.5% | 19.4% | 24.1% | 57 |
 | 478 | Globe Holidays | 8.5 | 68.7% | 12.1% | 19.3% | 140 |
