@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-663 hourly samples between 2026-10-28 and 2026-12-16, 11,730,373 measurements at stops, 610,271 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+664 hourly samples between 2026-10-28 and 2026-12-16, 11,730,373 measurements at stops, 610,271 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -13,12 +13,12 @@
 | 486 | SMT Bus and Coach Ltd | 11.1 | 70.9% | 2.2% | 26.9% | 56 |
 | ML2 | TLC Travel | 10.9 | 40.0% | 31.6% | 28.4% | 121 |
 | PS28 | The Keighley Bus Company | 9.5 | 57.2% | 0.9% | 41.9% | 52 |
-| 635 | TLC Travel | 9.2 | 58.8% | 6.5% | 34.7% | 516 |
 | X17 | Stagecoach Yorkshire | 9.2 | 58.6% | 4.5% | 36.9% | 822 |
+| 635 | TLC Travel | 9.2 | 58.8% | 6.5% | 34.7% | 516 |
 | 478 | Globe Holidays | 8.9 | 69.3% | 11.8% | 18.9% | 146 |
 | 508 | First Halifax | 8.7 | 57.7% | 3.7% | 38.5% | 2064 |
-| 781 | Connexions Buses | 8.6 | 61.8% | 4.0% | 34.2% | 73 |
 | K85 | Team Pennine | 8.6 | 65.2% | 0.7% | 34.2% | 52 |
+| 781 | Connexions Buses | 8.6 | 61.8% | 4.0% | 34.2% | 73 |
 | WA1 | Arriva Yorkshire | 8.5 | 55.7% | 18.7% | 25.6% | 61 |
 | 615 | East Yorkshire | 8.2 | 52.6% | 4.6% | 42.9% | 1423 |
 
@@ -34,8 +34,8 @@
 | C39 | Team Pennine | -0.4 | 9.3% | 45.3% | 45.3% | 41 |
 | K78 | Team Pennine | -0.1 | 6.0% | 42.6% | 51.4% | 37 |
 | WF1 | Arriva Yorkshire | 0.2 | 4.2% | 32.1% | 63.7% | 57 |
-| 208 | Stagecoach Yorkshire | 0.2 | 21.1% | 46.5% | 32.4% | 172 |
 | 42 | First Leeds | 0.2 | 8.1% | 30.1% | 61.8% | 6374 |
+| 208 | Stagecoach Yorkshire | 0.2 | 21.1% | 46.5% | 32.4% | 172 |
 
 ## By operator
 
