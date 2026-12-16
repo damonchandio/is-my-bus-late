@@ -1,0 +1,310 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+7A,First Leeds,100,4,7310.0,7,8,85,25.5
+358,"First Halifax, Calder Valley & Huddersfield",15,1,2648.0,2,0,13,152.0
+141,Arriva Yorkshire,174,7,24246.0,51,36,87,152.0
+D1,Team Pennine,181,8,17774.0,10,20,151,98.0
+561,Team Pennine,53,3,27317.0,42,3,8,493.0
+840,Coastliner,53,4,8858.0,10,1,42,151.0
+156,Arriva Yorkshire,75,6,14119.0,20,17,38,25.0
+205,A Lyles and Son,31,2,1655.0,0,0,31,30.0
+964,Connexions Buses,24,1,28007.0,24,0,0,1151.0
+100,Globe Coaches,26,2,-2835.0,0,14,12,-89.5
+200,Arriva Yorkshire,267,10,17993.0,38,69,160,59.0
+250,Arriva Yorkshire,28,2,2891.0,0,0,28,89.5
+476,Arriva Yorkshire,29,3,-631.0,0,10,19,-28.0
+105,Arriva Yorkshire,48,4,3586.0,0,3,45,74.5
+M6,The Burnley Bus Company,51,3,9882.0,18,5,28,216.0
+39,First Leeds,65,4,5593.0,0,3,62,75.0
+7,Globe Coaches,10,2,2091.0,2,0,8,196.0
+198,Globe Coaches,29,1,-785.0,0,12,17,-39.0
+X84,First Leeds,141,6,30508.0,59,13,69,212.0
+548,First Halifax,101,5,1990.0,0,24,77,26.0
+522,First Halifax,69,3,7099.0,4,8,57,98.0
+T1,TLC Travel,16,2,-3150.0,0,4,12,-29.0
+613,First Bradford,36,2,4581.0,1,1,34,31.5
+641,First Bradford,125,4,1477.0,0,20,105,27.0
+622,First Bradford,103,5,9878.0,2,0,101,78.0
+546,Team Pennine,34,1,10111.0,2,0,32,203.0
+126,Arriva Yorkshire,271,13,45890.0,77,37,157,35.0
+14,First Leeds,135,6,21002.0,26,7,102,155.0
+21,Team Pennine,24,2,-427.0,0,7,17,30.5
+508,First Halifax,107,5,64263.0,95,0,12,567.0
+595,TLC Travel,21,2,540.0,0,4,17,22.0
+19,First Leeds,131,5,36368.0,59,4,68,255.0
+617,First Bradford,116,5,-15962.0,9,53,54,-44.5
+620,First Bradford,243,9,24420.0,26,14,203,88.0
+ML1,Station Coaches,42,3,7229.0,10,7,25,211.0
+409,Arriva Yorkshire,21,1,1261.0,0,0,21,51.0
+649,TLC Travel,30,3,3889.0,0,1,29,148.0
+324,"First Halifax, Calder Valley & Huddersfield",162,10,23591.0,18,4,140,98.0
+DTB,Station Coaches,25,3,-908.0,0,10,15,-33.0
+FTB,Team Pennine,34,3,3361.0,3,0,31,84.0
+163,Arriva Yorkshire,463,20,42655.0,35,51,377,82.0
+444,Arriva Yorkshire,157,7,640.0,2,49,106,-27.0
+232,Arriva Yorkshire,108,4,1759.0,0,17,91,16.0
+356,"First Halifax, Calder Valley & Huddersfield",30,2,2739.0,0,3,27,90.0
+107,Arriva Yorkshire,27,2,-1115.0,0,10,17,-36.0
+534,Team Pennine,28,1,7716.0,14,1,13,295.5
+11,Connexions Buses,73,2,2533.0,0,16,57,79.0
+A2,Flyer,109,4,8653.0,7,11,91,78.0
+D3,Team Pennine,62,2,1395.0,0,9,53,28.0
+56,First Leeds,564,22,62378.0,125,115,324,36.5
+310,"First Halifax, Calder Valley & Huddersfield",74,2,14527.0,7,0,67,200.5
+607,First Bradford,146,8,45413.0,55,2,89,215.0
+80,Squarepeg,35,2,10318.0,10,4,21,16.0
+571,East Yorkshire,106,6,26358.0,47,8,51,274.0
+642,First Bradford,57,6,4644.0,4,0,53,33.0
+116,First Leeds,97,5,992.0,0,13,84,19.0
+619,East Yorkshire,92,4,36565.0,41,0,51,122.0
+61,East Yorkshire,38,2,4592.0,0,0,38,120.0
+30,East Yorkshire,40,2,9108.0,12,0,28,205.0
+361,First South Yorkshire,6,2,414.0,0,0,6,71.5
+271,Arriva Yorkshire,22,2,-319.0,0,0,22,-28.5
+147,Arriva Yorkshire,92,4,-1989.0,8,39,45,-48.0
+K9,The Keighley Bus Company,78,5,4835.0,0,2,76,72.5
+K3,The Keighley Bus Company,46,3,3357.0,0,6,40,117.5
+370,"First Halifax, Calder Valley & Huddersfield",116,6,12307.0,20,1,95,35.0
+22,Team Pennine,49,2,13175.0,34,7,8,350.0
+5,First Leeds,187,9,24935.0,27,34,126,35.0
+2,First Leeds,293,14,17045.0,7,53,233,71.0
+K5,The Keighley Bus Company,42,4,3910.0,3,3,36,86.5
+372,"First Halifax, Calder Valley & Huddersfield",149,8,16506.0,21,20,108,88.0
+378,TLC Travel,31,4,2609.0,3,4,24,20.0
+9C,Squarepeg,126,4,32426.0,51,5,70,214.0
+75,First Leeds,93,3,7636.0,0,6,87,82.0
+272,Arriva Yorkshire,23,2,4350.0,2,0,21,201.0
+24,First Leeds,298,14,43768.0,73,41,184,69.5
+175,Arriva Yorkshire,73,4,26945.0,37,0,36,311.0
+22,First Leeds,78,6,33150.0,29,13,36,139.5
+7,First Leeds,104,6,2186.0,0,33,71,15.0
+27,First Leeds,121,7,15494.0,12,4,105,91.0
+55,First Leeds,67,3,12955.0,26,3,38,212.0
+K4,The Keighley Bus Company,91,4,24663.0,43,0,48,256.0
+249,Globe Coaches,15,2,1942.0,0,0,15,141.0
+512,First Halifax,72,3,4941.0,0,9,63,89.5
+120,Globe Coaches,20,1,2999.0,0,0,20,152.0
+81,Squarepeg,34,2,1499.0,2,1,31,25.0
+PR2,First Leeds,59,5,-1990.0,3,23,33,26.0
+39,Globe Coaches,74,3,16756.0,22,22,30,88.5
+60A,The Keighley Bus Company,126,5,28568.0,38,3,85,212.5
+597,TLC Travel,21,1,4599.0,8,2,11,259.0
+PR1,First Leeds,29,5,-1189.0,0,9,20,15.0
+316,"First Halifax, Calder Valley & Huddersfield",56,4,8450.0,10,1,45,96.5
+314,"First Halifax, Calder Valley & Huddersfield",71,4,12284.0,9,1,61,157.0
+328,"First Halifax, Calder Valley & Huddersfield",224,12,34607.0,11,47,166,22.5
+923,Connexions Buses,10,1,1428.0,0,0,10,154.0
+626,First Bradford,96,5,10322.0,12,0,84,82.5
+496,Arriva Yorkshire,345,14,33433.0,67,77,201,63.0
+149,Arriva Yorkshire,177,7,51340.0,77,5,95,258.0
+493,Arriva Yorkshire,31,2,2411.0,0,1,30,86.0
+202,Arriva Yorkshire,259,12,72236.0,110,50,99,98.0
+281,Arriva Yorkshire,123,6,2633.0,0,22,101,29.0
+118,Arriva Yorkshire,65,4,1451.0,0,14,51,-31.0
+687,First Bradford,68,6,4740.0,7,1,60,32.0
+965,Connexions Buses,45,2,17135.0,35,2,8,389.0
+966,Squarepeg,36,2,-6672.0,2,31,3,-209.5
+502,Team Pennine,76,4,5274.0,0,4,72,76.5
+40,First Leeds,225,11,16941.0,22,29,174,27.0
+501,First Halifax,290,14,56987.0,75,2,213,138.0
+16,First Leeds,415,15,89515.0,154,51,210,154.0
+47,First Leeds,120,4,9834.0,13,21,86,74.0
+598,TLC Travel,18,1,-1795.0,0,7,11,-31.0
+407,Stevenson's Travel,10,1,1605.0,0,0,10,171.0
+259,TLC Travel,68,4,3486.0,3,16,49,81.5
+7,The Harrogate Bus Company,127,6,23869.0,25,4,98,202.0
+678,TLC Travel,23,2,1532.0,0,0,23,80.0
+660,TLC Travel,86,3,248.0,0,21,65,-26.0
+283,Arriva Yorkshire,169,8,3912.0,11,46,112,9.0
+231,Arriva Yorkshire,100,4,496.0,5,33,62,16.0
+PR3,First Leeds,20,4,1996.0,2,1,17,83.5
+537,"First Halifax, Calder Valley & Huddersfield",70,3,17018.0,20,0,50,232.0
+106,Arriva Yorkshire,180,11,4844.0,1,52,127,21.0
+542,First Halifax,63,5,5882.0,13,16,34,41.0
+A1,Flyer,123,7,39974.0,49,0,74,240.0
+D2,Team Pennine,3,1,-163.0,0,1,2,-46.0
+86,First Leeds,89,2,-2552.0,0,33,56,-34.0
+91,First Leeds,208,7,17408.0,35,42,131,36.5
+530,Team Pennine,18,2,1540.0,0,5,13,85.0
+901,TLC Travel,61,3,257.0,0,11,50,20.0
+524,Team Pennine,11,2,2117.0,1,0,10,90.0
+911,Stotts Coaches,40,2,7261.0,4,0,36,45.5
+394,Stotts Coaches,28,2,7287.0,10,4,14,91.0
+335,Stotts Coaches,54,3,21417.0,38,1,15,388.5
+H6,Stotts Coaches,29,1,10482.0,15,1,13,308.0
+384,Stotts Coaches,34,1,7135.0,2,8,24,34.0
+H1,Stotts Coaches,16,1,1231.0,0,0,16,87.0
+213,East Yorkshire,56,2,4928.0,5,10,41,144.0
+612,First Bradford,200,12,10737.0,0,20,180,33.5
+212,East Yorkshire,118,4,12872.0,12,7,99,78.5
+157,Arriva Yorkshire,91,4,8077.0,19,12,60,26.0
+353,First South Yorkshire,11,3,2470.0,2,0,9,81.0
+28,First Leeds,67,3,21416.0,32,0,35,247.0
+96A,Globe Holidays,37,1,2986.0,3,2,32,80.0
+229,Arriva Yorkshire,315,16,99641.0,158,42,115,302.0
+203,Arriva Yorkshire,277,10,63193.0,89,34,154,132.0
+K14,The Keighley Bus Company,28,1,-73.0,0,4,24,20.0
+ML2,TLC Travel,26,1,642.0,3,14,9,-81.5
+371,"First Halifax, Calder Valley & Huddersfield",120,5,14682.0,22,16,82,92.0
+64,Connexions Buses,113,6,8824.0,24,39,50,44.0
+671,First Bradford,75,2,10612.0,10,8,57,147.0
+48,First Leeds,17,2,1896.0,0,1,16,135.0
+12,First Leeds,274,15,16600.0,28,56,190,38.0
+49,First Leeds,375,17,47696.0,58,33,284,76.0
+K1,The Keighley Bus Company,40,4,-1028.0,0,14,26,27.0
+K2,The Keighley Bus Company,45,3,5107.0,0,1,44,131.0
+680,First Bradford,66,3,5103.0,0,4,62,84.0
+395,Stotts Coaches,8,1,1027.0,0,0,8,141.0
+H5,Stotts Coaches,16,2,3962.0,2,1,13,137.0
+51,First Leeds,77,6,-4935.0,15,23,39,25.0
+52,First Leeds,99,5,24197.0,39,9,51,90.0
+13A,First Leeds,191,8,36029.0,64,36,91,150.0
+4F,First Leeds,205,8,-6459.0,8,80,117,-35.0
+135,Arriva Yorkshire,46,2,4371.0,1,1,44,89.5
+562,Team Pennine,65,2,12518.0,4,6,55,135.0
+509,First Halifax,27,3,2040.0,4,5,18,32.0
+122,Arriva Yorkshire,148,8,-298.0,3,30,115,5.0
+485,Globe Coaches,37,2,4453.0,6,4,27,136.0
+96,Globe Holidays,43,3,28615.0,38,5,0,797.0
+X20,Globe Coaches,4,1,732.0,0,0,4,167.0
+9,Squarepeg,108,3,23349.0,41,15,52,199.5
+165,Arriva Yorkshire,122,6,20934.0,25,4,93,152.5
+103,Arriva Yorkshire,49,3,5188.0,12,8,29,16.0
+B3,The Keighley Bus Company,74,4,5401.0,5,13,56,79.0
+50A,First Leeds,204,8,-5755.0,5,83,116,-35.0
+19A,First Leeds,108,4,8201.0,4,18,86,95.0
+644,TLC Travel,32,1,32119.0,32,0,0,988.0
+686,First Bradford,118,7,27924.0,47,5,66,112.0
+681,First Bradford,43,3,17497.0,21,2,20,277.0
+521,First Halifax,133,7,7471.0,3,23,107,33.0
+635,TLC Travel,18,2,15334.0,12,0,6,705.5
+640,First Bradford,96,5,16447.0,8,11,77,128.5
+523,First Halifax,66,3,4424.0,3,8,55,79.0
+676,TLC Travel,81,2,16880.0,28,5,48,184.0
+205,TLC Travel,68,2,67739.0,56,0,12,799.0
+148,Arriva Yorkshire,167,8,14639.0,27,52,88,-26.0
+446,Arriva Yorkshire,153,7,8426.0,3,13,137,33.0
+577,Team Pennine,63,2,15165.0,9,9,45,145.0
+563,Team Pennine,58,3,6248.0,0,0,58,87.5
+307,"First Halifax, Calder Valley & Huddersfield",37,3,2530.0,0,0,37,72.0
+X1,First Halifax,166,11,30848.0,45,4,117,125.5
+636,First Bradford,80,5,34817.0,44,0,36,415.0
+962,Connexions Buses,53,3,16424.0,17,2,34,201.0
+36,The Harrogate Bus Company,340,19,38095.0,37,36,267,96.0
+614,First Bradford,46,2,32263.0,35,11,0,1161.5
+645,First Bradford,281,10,3951.0,2,66,213,22.0
+K7,The Keighley Bus Company,66,4,-3036.0,0,16,50,23.5
+X52,Connexions Buses,24,2,5177.0,5,1,18,232.5
+656,TLC Travel,29,1,1893.0,1,0,28,34.0
+679,TLC Travel,7,1,-162.0,0,0,7,-26.0
+M4,The Burnley Bus Company,149,7,12402.0,6,16,127,96.0
+164,Arriva Yorkshire,134,6,1550.0,5,46,83,7.0
+592,First Halifax,121,6,26659.0,23,0,98,233.0
+425,Arriva Yorkshire,179,8,56779.0,67,17,95,135.0
+168,Arriva Yorkshire,108,6,1236.0,1,22,85,5.5
+303,Team Pennine,20,1,6021.0,14,0,6,329.5
+360,Team Pennine,59,3,7488.0,10,2,47,96.0
+590,First Halifax,137,4,4093.0,3,23,111,27.0
+302,"First Halifax, Calder Valley & Huddersfield",78,3,11752.0,3,2,73,200.5
+65,First Leeds,80,4,5561.0,2,7,71,31.0
+112A,East Yorkshire,2,1,195.0,0,0,2,97.5
+7,The Burnley Bus Company,6,1,71.0,0,0,6,29.0
+187,Arriva Yorkshire,63,3,709.0,3,13,47,39.0
+633,East Yorkshire,128,8,-1881.0,0,40,88,29.0
+616,East Yorkshire,53,2,10870.0,14,9,30,28.0
+94,Globe Holidays,56,3,-2477.0,0,18,38,-28.0
+351,First South Yorkshire,18,5,9453.0,12,0,6,597.0
+354,First South Yorkshire,7,3,3262.0,3,0,4,92.0
+543,First Halifax,28,3,9056.0,16,1,11,449.5
+201,Arriva Yorkshire,191,9,5662.0,19,54,118,9.0
+304,Team Pennine,26,1,10912.0,25,0,1,391.0
+255,Arriva Yorkshire,223,9,23336.0,39,35,149,75.0
+K6,The Keighley Bus Company,34,2,5018.0,2,1,31,97.5
+K11,The Keighley Bus Company,21,1,3622.0,2,1,18,84.0
+586,First Halifax,11,2,2203.0,2,0,9,177.0
+408,Arriva Yorkshire,18,1,2227.0,2,0,16,113.0
+261,Arriva Yorkshire,86,4,12387.0,16,4,66,148.0
+111,Arriva Yorkshire,4,1,356.0,0,0,4,74.0
+3,First Leeds,137,7,42758.0,35,17,85,41.0
+34,First Leeds,196,9,79836.0,112,4,80,332.0
+62,First Leeds,30,3,887.0,3,2,25,77.0
+50,First Leeds,205,8,-1300.0,0,53,152,9.0
+66,The Keighley Bus Company,101,6,27558.0,41,0,60,267.0
+60,The Keighley Bus Company,227,10,11749.0,9,36,182,32.0
+67,The Keighley Bus Company,108,4,19106.0,16,5,87,158.0
+184,Bee Network,94,4,23226.0,39,2,53,233.5
+382,"First Halifax, Calder Valley & Huddersfield",41,3,456.0,0,1,40,24.0
+383,"First Halifax, Calder Valley & Huddersfield",104,7,1591.0,0,19,85,19.0
+377,TLC Travel,40,2,989.0,0,6,34,25.0
+602,TLC Travel,80,2,1625.0,2,18,60,30.5
+174,Arriva Yorkshire,59,4,4408.0,5,5,49,30.0
+25,First Leeds,47,4,17865.0,28,0,19,449.0
+33,First Leeds,123,7,34616.0,55,0,68,272.0
+576,First Halifax,217,12,73697.0,116,31,70,324.0
+X63,"First Halifax, Calder Valley & Huddersfield",196,12,28100.0,23,14,159,89.5
+140,Arriva Yorkshire,164,8,916.0,4,55,105,-10.0
+230A,Arriva Yorkshire,45,3,11572.0,14,0,31,266.0
+511,First Halifax,38,1,4223.0,0,0,38,96.0
+513,First Halifax,28,2,1938.0,0,0,28,53.5
+X70,Connexions Buses,22,3,3691.0,4,0,18,128.0
+510,First Halifax,21,2,1084.0,0,0,21,29.0
+101,Globe Coaches,43,3,2604.0,6,11,26,29.0
+120A,Globe Coaches,14,1,-1864.0,0,7,7,-66.5
+22,Connexions Buses,36,3,2379.0,0,2,34,79.0
+254,Arriva Yorkshire,218,9,6053.0,11,53,154,24.0
+38,First Leeds,108,5,16159.0,8,4,96,151.5
+308,"First Halifax, Calder Valley & Huddersfield",85,4,12882.0,21,0,64,98.0
+306,"First Halifax, Calder Valley & Huddersfield",48,4,1806.0,0,2,46,25.5
+940,Connexions Buses,28,2,3692.0,6,2,20,89.5
+526,Team Pennine,82,3,72315.0,51,0,31,1012.5
+596,TLC Travel,37,4,424.0,0,5,32,19.0
+412,Connexions Buses,5,1,154.0,0,0,5,34.0
+195,Arriva Yorkshire,110,4,14741.0,22,6,82,84.0
+268,Arriva Yorkshire,406,17,68310.0,87,48,271,123.5
+574,Team Pennine,68,2,13750.0,11,2,55,211.5
+579,First Halifax,111,4,17784.0,29,2,80,113.0
+189,Arriva Yorkshire,153,9,4260.0,6,39,108,31.0
+104,Arriva Yorkshire,50,5,12704.0,25,0,25,289.0
+843,Coastliner,90,5,12242.0,6,12,72,149.5
+42,First Leeds,311,15,13542.0,8,57,246,23.0
+4,First Leeds,202,9,-6889.0,0,62,140,-29.5
+62,The Keighley Bus Company,140,7,22338.0,23,14,103,152.5
+618,First Bradford,96,5,9462.0,6,21,69,18.0
+549,"First Halifax, Calder Valley & Huddersfield",174,8,88597.0,77,6,91,210.5
+H3,Stotts Coaches,3,1,875.0,2,0,1,331.0
+387,"First Halifax, Calder Valley & Huddersfield",27,1,3232.0,1,0,26,94.0
+7S,First Leeds,98,5,1818.0,2,26,70,8.0
+196,Arriva Yorkshire,102,5,-3529.0,0,32,70,-32.5
+280,Arriva Yorkshire,125,9,24113.0,30,4,91,86.0
+587,Team Pennine,85,4,18099.0,32,1,52,186.0
+X1,Team Pennine,94,4,2234.0,0,15,79,26.0
+110,Arriva Yorkshire,195,11,13897.0,27,44,124,29.0
+64,The Keighley Bus Company,30,2,5131.0,4,2,24,176.0
+A3,Flyer,113,5,9739.0,15,18,80,73.0
+31,Squarepeg,39,1,6942.0,4,2,33,156.0
+21,Connexions Buses,34,2,4714.0,4,0,30,92.5
+608,First Bradford,122,5,10919.0,10,16,96,90.5
+3A,First Leeds,138,8,26188.0,27,7,104,208.0
+72,First Bradford,312,16,60072.0,76,9,227,199.0
+637,First Bradford,73,4,7387.0,4,7,62,94.0
+499,Stringers,31,2,-1643.0,1,21,9,-106.0
+112,East Yorkshire,29,2,429.0,0,9,20,30.0
+615,East Yorkshire,44,4,10742.0,10,6,28,91.0
+961,Connexions Buses,19,1,3378.0,4,0,15,156.0
+591,First Halifax,118,5,20404.0,36,25,57,96.0
+20,Team Pennine,52,5,1442.0,0,6,46,32.5
+343,Team Pennine,79,4,8518.0,3,8,68,95.0
+K12,The Keighley Bus Company,12,1,1845.0,0,0,12,175.5
+580,Kirkby Lonsdale Coaches,2,1,135.0,0,0,2,67.5
+102,Arriva Yorkshire,16,2,1891.0,3,0,13,85.5
+662,The Keighley Bus Company,283,12,38807.0,45,19,219,100.0
+72,The Keighley Bus Company,3,1,-38.0,0,0,3,-31.0
+13,First Leeds,173,7,26179.0,26,6,141,149.0
+15,First Leeds,101,6,4829.0,0,5,96,69.0
+X11,First Bradford,129,6,18929.0,18,9,102,148.0
+301,"First Halifax, Calder Valley & Huddersfield",56,3,19493.0,22,2,32,206.0
+X6,First Bradford,126,15,3672.0,20,28,78,52.5
+342,"First Halifax, Calder Valley & Huddersfield",36,2,-739.0,6,12,18,27.0
+B1,The Keighley Bus Company,37,3,20016.0,21,3,13,431.0
+B2,The Keighley Bus Company,35,2,2850.0,0,2,33,86.0
+74,First Leeds,76,3,1572.0,0,19,57,-25.5
+23,First Leeds,289,12,57446.0,86,3,200,135.0
