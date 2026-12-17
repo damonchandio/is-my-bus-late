@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-687 hourly samples between 2026-10-28 and 2026-12-17, 12,186,810 measurements at stops, 633,612 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+688 hourly samples between 2026-10-28 and 2026-12-17, 12,186,810 measurements at stops, 633,612 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -18,8 +18,8 @@
 | 635 | TLC Travel | 9.3 | 59.6% | 6.4% | 34.1% | 539 |
 | X17 | Stagecoach Yorkshire | 9.2 | 58.6% | 4.5% | 36.9% | 822 |
 | 478 | Globe Holidays | 8.8 | 68.8% | 12.2% | 19.0% | 149 |
-| WA1 | Arriva Yorkshire | 8.7 | 55.9% | 19.3% | 24.8% | 64 |
 | 508 | First Halifax | 8.7 | 58.2% | 3.7% | 38.1% | 2139 |
+| WA1 | Arriva Yorkshire | 8.7 | 55.9% | 19.3% | 24.8% | 64 |
 | 781 | Connexions Buses | 8.6 | 62.9% | 3.8% | 33.3% | 76 |
 
 ## The 10 most punctual routes
@@ -53,8 +53,8 @@
 | Globe Holidays | 55.3% | 22.5% | 2647 |
 | Coastliner | 56.0% | 35.9% | 1375 |
 | Arriva Yorkshire | 58.0% | 22.6% | 128196 |
-| Stagecoach Yorkshire | 58.3% | 25.7% | 42782 |
 | Connexions Buses | 58.3% | 29.4% | 8760 |
+| Stagecoach Yorkshire | 58.3% | 25.7% | 42782 |
 | Stringers | 59.1% | 9.4% | 218 |
 | TLC Travel | 59.2% | 29.0% | 19184 |
 | East Yorkshire | 60.0% | 28.2% | 15408 |
