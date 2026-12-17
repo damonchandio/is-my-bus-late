@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-706 hourly samples between 2026-10-28 and 2026-12-17, 12,576,975 measurements at stops, 653,606 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+707 hourly samples between 2026-10-28 and 2026-12-17, 12,592,053 measurements at stops, 654,390 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -17,8 +17,8 @@
 | PS28 | The Keighley Bus Company | 9.7 | 56.6% | 0.8% | 42.6% | 60 |
 | 635 | TLC Travel | 9.3 | 59.7% | 6.2% | 34.1% | 561 |
 | X17 | Stagecoach Yorkshire | 9.2 | 58.6% | 4.5% | 36.9% | 822 |
-| 508 | First Halifax | 8.6 | 57.7% | 3.7% | 38.6% | 2199 |
 | 478 | Globe Holidays | 8.6 | 68.3% | 12.6% | 19.2% | 150 |
+| 508 | First Halifax | 8.6 | 57.7% | 3.7% | 38.6% | 2202 |
 | 781 | Connexions Buses | 8.5 | 62.8% | 3.9% | 33.3% | 79 |
 | WA1 | Arriva Yorkshire | 8.5 | 55.5% | 21.0% | 23.6% | 67 |
 
@@ -30,9 +30,9 @@
 | AL7 | A Lyles and Son | -11.1 | 1.4% | 93.2% | 5.4% | 32 |
 | SM39 | Flyer | -4.8 | 0.2% | 53.7% | 46.1% | 42 |
 | 406 | Stevenson's Travel | -2.4 | 4.1% | 68.0% | 27.9% | 96 |
-| PR1 | First Leeds | -0.7 | 6.3% | 47.9% | 45.8% | 2113 |
+| PR1 | First Leeds | -0.7 | 6.3% | 47.9% | 45.8% | 2115 |
+| PR2 | First Leeds | -0.5 | 6.1% | 44.2% | 49.7% | 1803 |
 | C39 | Team Pennine | -0.5 | 8.2% | 44.9% | 47.0% | 47 |
-| PR2 | First Leeds | -0.5 | 6.1% | 44.2% | 49.7% | 1799 |
 | K78 | Team Pennine | 0.1 | 10.1% | 42.3% | 47.6% | 42 |
 | 208 | Stagecoach Yorkshire | 0.2 | 21.1% | 46.5% | 32.4% | 172 |
 | WF1 | Arriva Yorkshire | 0.2 | 3.9% | 32.9% | 63.2% | 62 |
@@ -44,33 +44,33 @@
 | SMT Bus and Coach Ltd | 31.5% | 61.5% | 275 |
 | Kirkby Lonsdale Coaches | 32.5% | 67.5% | 361 |
 | Wilfreda Beehive | 39.8% | 36.1% | 90 |
-| A Lyles and Son | 40.4% | 41.8% | 979 |
+| A Lyles and Son | 40.3% | 41.7% | 981 |
 | Stevenson's Travel | 46.6% | 15.2% | 208 |
 | Stagecoach Cumbria and North Lancashire | 47.3% | 45.4% | 394 |
 | Squarepeg | 50.7% | 36.1% | 4077 |
-| Bee Network | 54.8% | 37.4% | 2229 |
-| Coastliner | 55.1% | 36.9% | 1491 |
-| Globe Coaches | 55.2% | 26.2% | 6233 |
-| Globe Holidays | 55.5% | 22.5% | 2734 |
-| Arriva Yorkshire | 58.1% | 22.6% | 133136 |
+| Bee Network | 54.8% | 37.4% | 2233 |
+| Coastliner | 55.1% | 36.9% | 1498 |
+| Globe Coaches | 55.2% | 26.2% | 6236 |
+| Globe Holidays | 55.5% | 22.5% | 2736 |
+| Arriva Yorkshire | 58.1% | 22.6% | 133272 |
 | Stringers | 58.2% | 9.6% | 227 |
-| Connexions Buses | 58.3% | 29.5% | 9095 |
+| Connexions Buses | 58.3% | 29.5% | 9096 |
 | Stagecoach Yorkshire | 58.3% | 25.7% | 42792 |
-| TLC Travel | 59.1% | 29.1% | 19745 |
-| East Yorkshire | 60.0% | 28.2% | 15845 |
-| The Burnley Bus Company | 60.5% | 29.0% | 3788 |
+| TLC Travel | 59.1% | 29.1% | 19761 |
+| East Yorkshire | 60.0% | 28.2% | 15863 |
+| The Burnley Bus Company | 60.5% | 29.0% | 3793 |
 | Station Coaches | 61.0% | 10.8% | 884 |
-| First South Yorkshire | 62.3% | 33.6% | 4000 |
-| First Halifax | 62.7% | 26.5% | 45349 |
-| First Leeds | 62.8% | 20.0% | 172329 |
+| First South Yorkshire | 62.3% | 33.6% | 4004 |
+| First Halifax | 62.7% | 26.5% | 45402 |
+| First Leeds | 62.8% | 20.0% | 172582 |
 | Stotts Coaches | 63.8% | 26.5% | 3837 |
-| First Bradford | 64.4% | 19.6% | 70860 |
-| The Harrogate Bus Company | 67.4% | 22.5% | 6758 |
-| Team Pennine | 68.1% | 22.5% | 21853 |
-| The Keighley Bus Company | 69.5% | 21.2% | 29631 |
-| Flyer | 70.6% | 17.4% | 5653 |
+| First Bradford | 64.4% | 19.6% | 70967 |
+| The Harrogate Bus Company | 67.4% | 22.5% | 6772 |
+| Team Pennine | 68.1% | 22.5% | 21891 |
+| The Keighley Bus Company | 69.6% | 21.1% | 29680 |
+| Flyer | 70.6% | 17.4% | 5665 |
 | York Pullman | 71.2% | 9.5% | 274 |
-| First Halifax, Calder Valley & Huddersfield | 72.6% | 17.2% | 49026 |
+| First Halifax, Calder Valley & Huddersfield | 72.6% | 17.2% | 49086 |
 | 21 Transport | 83.0% | 10.7% | 195 |
 
 Typical minutes late = observation-weighted average of each hourly sample's median delay. Routes need 30 measured trips to appear. Source: DfT Bus Open Data Service (OGL v3.0).
