@@ -1,0 +1,6 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+351,First South Yorkshire,8,1,-8888.0,0,8,0,-1111.0
+72,First Bradford,11,1,1361.0,2,0,9,131.0
+501,First Halifax,17,1,-254.0,0,2,15,-11.0
+12,First Leeds,1,1,9.0,0,0,1,9.0
+363,"First Halifax, Calder Valley & Huddersfield",16,1,92.0,0,2,14,7.5
