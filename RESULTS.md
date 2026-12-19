@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-729 hourly samples between 2026-10-28 and 2026-12-19, 13,079,338 measurements at stops, 679,111 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+730 hourly samples between 2026-10-28 and 2026-12-19, 13,090,568 measurements at stops, 679,713 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -19,7 +19,7 @@
 | 635 | TLC Travel | 9.1 | 59.3% | 6.3% | 34.4% | 582 |
 | 781 | Connexions Buses | 8.7 | 63.6% | 3.8% | 32.6% | 81 |
 | 478 | Globe Holidays | 8.6 | 68.3% | 12.6% | 19.2% | 150 |
-| 508 | First Halifax | 8.5 | 57.5% | 3.7% | 38.8% | 2283 |
+| 508 | First Halifax | 8.5 | 57.5% | 3.7% | 38.8% | 2286 |
 | WA1 | Arriva Yorkshire | 8.4 | 55.7% | 20.7% | 23.6% | 68 |
 
 ## The 10 most punctual routes
@@ -34,8 +34,8 @@
 | C39 | Team Pennine | -0.6 | 8.2% | 45.0% | 46.9% | 48 |
 | PR2 | First Leeds | -0.5 | 6.1% | 44.3% | 49.6% | 1843 |
 | K78 | Team Pennine | 0.1 | 10.1% | 42.3% | 47.6% | 42 |
-| 42 | First Leeds | 0.2 | 8.0% | 29.8% | 62.2% | 7048 |
 | 208 | Stagecoach Yorkshire | 0.2 | 21.1% | 46.5% | 32.4% | 172 |
+| 42 | First Leeds | 0.2 | 7.9% | 29.8% | 62.2% | 7057 |
 
 ## By operator
 
@@ -48,29 +48,29 @@
 | Stevenson's Travel | 46.4% | 15.4% | 212 |
 | Stagecoach Cumbria and North Lancashire | 47.3% | 45.4% | 394 |
 | Squarepeg | 50.3% | 36.4% | 4204 |
-| Globe Coaches | 55.0% | 26.2% | 6446 |
-| Bee Network | 55.1% | 37.2% | 2314 |
-| Coastliner | 55.4% | 36.6% | 1670 |
+| Globe Coaches | 55.0% | 26.2% | 6448 |
+| Bee Network | 55.1% | 37.2% | 2317 |
+| Coastliner | 55.4% | 36.6% | 1674 |
 | Globe Holidays | 55.5% | 22.4% | 2792 |
 | Stringers | 57.7% | 10.5% | 231 |
-| Arriva Yorkshire | 57.8% | 22.9% | 139336 |
+| Arriva Yorkshire | 57.8% | 22.9% | 139439 |
 | Connexions Buses | 58.1% | 29.6% | 9421 |
 | Stagecoach Yorkshire | 58.3% | 25.7% | 42804 |
-| TLC Travel | 59.0% | 29.2% | 20474 |
-| East Yorkshire | 59.7% | 28.6% | 16461 |
-| The Burnley Bus Company | 60.2% | 29.3% | 3985 |
+| TLC Travel | 59.0% | 29.2% | 20489 |
+| East Yorkshire | 59.7% | 28.6% | 16474 |
+| The Burnley Bus Company | 60.2% | 29.2% | 3993 |
 | Station Coaches | 60.8% | 11.4% | 910 |
-| First South Yorkshire | 62.3% | 33.6% | 4201 |
-| First Halifax | 62.5% | 26.8% | 47129 |
-| First Leeds | 62.7% | 20.1% | 178846 |
+| First South Yorkshire | 62.4% | 33.6% | 4208 |
+| First Halifax | 62.5% | 26.8% | 47174 |
+| First Leeds | 62.7% | 20.1% | 179050 |
 | Stotts Coaches | 63.5% | 26.8% | 3990 |
-| First Bradford | 64.3% | 19.7% | 73578 |
-| The Harrogate Bus Company | 66.7% | 23.3% | 7148 |
-| Team Pennine | 67.7% | 23.0% | 23017 |
-| The Keighley Bus Company | 68.8% | 21.9% | 31232 |
-| Flyer | 70.2% | 17.8% | 5961 |
+| First Bradford | 64.3% | 19.7% | 73654 |
+| The Harrogate Bus Company | 66.7% | 23.3% | 7158 |
+| Team Pennine | 67.7% | 23.0% | 23041 |
+| The Keighley Bus Company | 68.9% | 21.9% | 31265 |
+| Flyer | 70.3% | 17.8% | 5970 |
 | York Pullman | 71.2% | 9.5% | 274 |
-| First Halifax, Calder Valley & Huddersfield | 72.4% | 17.4% | 50876 |
+| First Halifax, Calder Valley & Huddersfield | 72.4% | 17.4% | 50922 |
 | 21 Transport | 81.1% | 12.9% | 202 |
 
 Typical minutes late = observation-weighted average of each hourly sample's median delay. Routes need 30 measured trips to appear. Source: DfT Bus Open Data Service (OGL v3.0).
