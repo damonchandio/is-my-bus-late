@@ -1,0 +1,9 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+X1,First Halifax,1,1,227.0,0,0,1,227.0
+TK2,Arriva Yorkshire,12,2,1459.0,0,0,12,144.5
+72,First Bradford,57,5,4919.0,0,3,54,90.0
+16A,First Leeds,8,1,1347.0,0,0,8,165.5
+A2,Flyer,10,2,629.0,0,0,10,49.0
+24,First Leeds,4,1,626.0,0,0,4,157.0
+501,First Halifax,2,1,95.0,0,0,2,47.5
+A1,Flyer,7,2,8425.0,4,0,3,1963.0
