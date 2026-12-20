@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-732 hourly samples between 2026-10-28 and 2026-12-20, 13,101,082 measurements at stops, 680,293 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+733 hourly samples between 2026-10-28 and 2026-12-20, 13,101,115 measurements at stops, 680,298 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -61,13 +61,13 @@
 | The Burnley Bus Company | 60.2% | 29.2% | 4000 |
 | Station Coaches | 60.8% | 11.4% | 910 |
 | First South Yorkshire | 62.3% | 33.6% | 4212 |
-| First Halifax | 62.5% | 26.8% | 47217 |
-| First Leeds | 62.7% | 20.1% | 179244 |
+| First Halifax | 62.5% | 26.8% | 47218 |
+| First Leeds | 62.7% | 20.1% | 179245 |
 | Stotts Coaches | 63.5% | 26.8% | 3990 |
-| First Bradford | 64.3% | 19.7% | 73720 |
+| First Bradford | 64.3% | 19.7% | 73722 |
 | The Harrogate Bus Company | 66.7% | 23.3% | 7170 |
 | Team Pennine | 67.7% | 22.9% | 23065 |
-| The Keighley Bus Company | 68.9% | 21.9% | 31299 |
+| The Keighley Bus Company | 68.9% | 21.9% | 31300 |
 | Flyer | 70.2% | 17.9% | 5983 |
 | York Pullman | 71.2% | 9.5% | 274 |
 | First Halifax, Calder Valley & Huddersfield | 72.4% | 17.4% | 50970 |

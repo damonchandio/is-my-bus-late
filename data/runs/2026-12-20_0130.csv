@@ -1,0 +1,5 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+72,First Bradford,5,2,-544.0,0,5,0,-111.0
+592,First Halifax,1,1,547.0,1,0,0,547.0
+60,The Keighley Bus Company,12,1,823.0,0,0,12,79.5
+34,First Leeds,15,1,-145.0,0,1,14,-24.0
