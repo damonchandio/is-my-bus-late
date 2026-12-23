@@ -1,0 +1,12 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+425,Arriva Yorkshire,1,1,22.0,0,0,1,22.0
+168,Arriva Yorkshire,7,1,105.0,0,0,7,17.0
+645,First Bradford,6,1,-1541.0,0,1,5,22.0
+164,Arriva Yorkshire,1,1,0.0,0,0,1,0.0
+383,"First Halifax, Calder Valley & Huddersfield",9,1,73.0,0,0,9,14.0
+9A,First Leeds,5,1,-1050.0,0,4,1,-221.0
+501,First Halifax,26,1,482.0,0,2,24,16.0
+12,First Leeds,8,1,226.0,0,0,8,26.0
+363,"First Halifax, Calder Valley & Huddersfield",22,1,3287.0,4,1,17,85.0
+72,First Bradford,57,2,-4587.0,0,34,23,-99.0
+110,Arriva Yorkshire,5,1,36.0,0,0,5,21.0
