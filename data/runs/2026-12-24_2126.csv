@@ -1,0 +1,4 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+662,The Keighley Bus Company,20,1,882.0,0,2,18,48.0
+36,The Harrogate Bus Company,8,1,1085.0,0,0,8,136.0
+60,The Keighley Bus Company,28,1,1513.0,0,3,25,46.0
