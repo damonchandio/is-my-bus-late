@@ -1,0 +1,20 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+226,Stagecoach Yorkshire,13,1,-2046.0,0,4,9,-31.0
+372,"First Halifax, Calder Valley & Huddersfield",26,1,1350.0,0,1,25,60.0
+22X,Stagecoach Yorkshire,12,1,1672.0,0,0,12,151.5
+67A,Stagecoach Yorkshire,8,1,606.0,0,0,8,93.0
+28,Stagecoach Yorkshire,2,1,103.0,0,0,2,51.5
+496,Arriva Yorkshire,15,1,-892.0,0,9,6,-86.0
+A1,Flyer,11,1,1591.0,0,0,11,135.0
+32,Stagecoach Yorkshire,1,1,-441.0,0,1,0,-441.0
+164,Arriva Yorkshire,31,1,3594.0,1,1,29,112.0
+X1,First Halifax,27,1,2331.0,2,0,25,56.0
+351,First South Yorkshire,2,1,13.0,0,0,2,6.5
+TK2,Arriva Yorkshire,3,1,476.0,0,0,3,150.0
+94,Globe Holidays,4,1,156.0,0,0,4,48.5
+11,Stagecoach Yorkshire,1,1,-447.0,0,1,0,-447.0
+59,Stagecoach Yorkshire,17,1,146.0,0,4,13,31.0
+72,First Bradford,9,1,363.0,0,0,9,43.0
+66,Stagecoach Yorkshire,8,1,192.0,0,0,8,18.0
+TK1,Arriva Yorkshire,3,1,236.0,0,0,3,93.0
+67C,Stagecoach Yorkshire,6,1,3545.0,6,0,0,614.0
