@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-873 hourly samples between 2026-10-28 and 2026-12-26, 14,529,658 measurements at stops, 754,994 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+874 hourly samples between 2026-10-28 and 2026-12-26, 14,529,658 measurements at stops, 754,994 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
