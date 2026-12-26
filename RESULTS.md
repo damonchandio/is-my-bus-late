@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-872 hourly samples between 2026-10-28 and 2026-12-26, 14,529,638 measurements at stops, 754,993 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+873 hourly samples between 2026-10-28 and 2026-12-26, 14,529,658 measurements at stops, 754,994 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -69,7 +69,7 @@
 | Team Pennine | 67.4% | 23.2% | 26237 |
 | The Keighley Bus Company | 68.6% | 21.7% | 35162 |
 | York Pullman | 69.6% | 9.7% | 294 |
-| Flyer | 70.1% | 17.4% | 6987 |
+| Flyer | 70.1% | 17.4% | 6988 |
 | First Halifax, Calder Valley & Huddersfield | 72.5% | 17.0% | 56568 |
 | 21 Transport | 81.4% | 12.8% | 230 |
 
