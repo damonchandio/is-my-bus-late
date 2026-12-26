@@ -1,0 +1,7 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+A1,Flyer,30,2,1637.0,0,0,30,62.5
+200,Arriva Yorkshire,4,1,748.0,1,0,3,171.0
+148,Arriva Yorkshire,24,1,1952.0,0,4,20,81.5
+268,Arriva Yorkshire,24,2,-654.0,0,12,12,-48.0
+189,Arriva Yorkshire,27,2,-175.0,0,8,19,-6.0
+21A,Stagecoach Yorkshire,2,1,110.0,0,0,2,55.0
