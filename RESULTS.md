@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-875 hourly samples between 2026-10-28 and 2026-12-27, 14,544,672 measurements at stops, 755,768 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+876 hourly samples between 2026-10-28 and 2026-12-27, 14,559,527 measurements at stops, 756,530 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -15,7 +15,7 @@
 | 486 | SMT Bus and Coach Ltd | 11.2 | 71.6% | 2.6% | 25.8% | 65 |
 | ML2 | TLC Travel | 11.0 | 39.3% | 31.2% | 29.5% | 143 |
 | PS28 | The Keighley Bus Company | 9.7 | 56.6% | 0.8% | 42.6% | 60 |
-| X17 | Stagecoach Yorkshire | 9.3 | 58.5% | 4.5% | 37.0% | 920 |
+| X17 | Stagecoach Yorkshire | 9.3 | 58.6% | 4.5% | 36.9% | 922 |
 | 781 | Connexions Buses | 9.1 | 65.0% | 3.4% | 31.6% | 88 |
 | 635 | TLC Travel | 8.8 | 57.6% | 6.1% | 36.3% | 642 |
 | 478 | Globe Holidays | 8.6 | 68.3% | 12.6% | 19.2% | 150 |
@@ -33,44 +33,44 @@
 | PR1 | First Leeds | -0.8 | 6.1% | 48.6% | 45.3% | 2345 |
 | C39 | Team Pennine | -0.6 | 8.2% | 45.0% | 46.9% | 48 |
 | PR2 | First Leeds | -0.5 | 6.0% | 44.7% | 49.3% | 1972 |
-| 37 | York Pullman | -0.1 | 12.1% | 28.0% | 59.9% | 141 |
-| 42 | First Leeds | 0.1 | 7.9% | 30.2% | 61.9% | 7877 |
-| 208 | Stagecoach Yorkshire | 0.1 | 21.0% | 46.9% | 32.1% | 191 |
+| 37 | York Pullman | -0.1 | 12.1% | 27.9% | 60.0% | 142 |
+| 42 | First Leeds | 0.1 | 7.9% | 30.3% | 61.8% | 7888 |
+| 208 | Stagecoach Yorkshire | 0.1 | 20.9% | 46.8% | 32.2% | 192 |
 
 ## By operator
 
 | Operator | On time | Over 5 min late | Trips |
 |---|---|---|---|
-| SMT Bus and Coach Ltd | 31.9% | 61.2% | 296 |
+| SMT Bus and Coach Ltd | 31.9% | 61.2% | 297 |
 | Kirkby Lonsdale Coaches | 33.0% | 67.0% | 388 |
 | Wilfreda Beehive | 39.8% | 36.1% | 90 |
 | A Lyles and Son | 43.2% | 38.9% | 1085 |
-| Stagecoach Cumbria and North Lancashire | 46.0% | 47.4% | 472 |
+| Stagecoach Cumbria and North Lancashire | 45.8% | 47.6% | 473 |
 | Stevenson's Travel | 46.8% | 15.6% | 224 |
 | Squarepeg | 50.8% | 35.2% | 4480 |
-| Globe Coaches | 55.1% | 25.6% | 6995 |
+| Globe Coaches | 55.0% | 25.6% | 7001 |
 | Bee Network | 55.3% | 37.0% | 2379 |
-| Globe Holidays | 56.0% | 21.6% | 3069 |
+| Globe Holidays | 55.9% | 21.6% | 3073 |
 | Stringers | 56.6% | 12.0% | 245 |
-| Coastliner | 56.7% | 34.4% | 2142 |
+| Coastliner | 56.6% | 34.5% | 2144 |
 | Connexions Buses | 57.4% | 30.1% | 10330 |
-| Arriva Yorkshire | 57.9% | 22.1% | 157448 |
-| Stagecoach Yorkshire | 58.3% | 25.8% | 47826 |
-| TLC Travel | 59.4% | 28.5% | 22404 |
-| East Yorkshire | 59.8% | 28.2% | 17899 |
-| The Burnley Bus Company | 59.8% | 29.3% | 4563 |
+| Arriva Yorkshire | 57.9% | 22.1% | 157611 |
+| Stagecoach Yorkshire | 58.3% | 25.7% | 47876 |
+| TLC Travel | 59.4% | 28.5% | 22427 |
+| The Burnley Bus Company | 59.8% | 29.3% | 4570 |
+| East Yorkshire | 59.8% | 28.2% | 17911 |
 | Station Coaches | 60.0% | 13.2% | 992 |
-| First South Yorkshire | 62.3% | 33.4% | 4687 |
-| First Leeds | 62.5% | 19.5% | 198819 |
-| First Halifax | 62.8% | 26.1% | 52113 |
+| First South Yorkshire | 62.3% | 33.5% | 4690 |
+| First Leeds | 62.5% | 19.5% | 199021 |
+| First Halifax | 62.8% | 26.1% | 52167 |
 | Stotts Coaches | 63.1% | 27.2% | 4374 |
-| First Bradford | 64.3% | 19.0% | 79302 |
-| The Harrogate Bus Company | 66.6% | 23.0% | 8281 |
-| Team Pennine | 67.4% | 23.2% | 26269 |
-| The Keighley Bus Company | 68.6% | 21.7% | 35203 |
-| York Pullman | 69.6% | 9.6% | 295 |
-| Flyer | 70.1% | 17.4% | 7002 |
-| First Halifax, Calder Valley & Huddersfield | 72.5% | 17.0% | 56619 |
+| First Bradford | 64.3% | 19.0% | 79387 |
+| The Harrogate Bus Company | 66.5% | 23.1% | 8292 |
+| Team Pennine | 67.4% | 23.2% | 26299 |
+| The Keighley Bus Company | 68.7% | 21.7% | 35246 |
+| York Pullman | 69.8% | 9.6% | 297 |
+| Flyer | 70.1% | 17.4% | 7017 |
+| First Halifax, Calder Valley & Huddersfield | 72.5% | 17.0% | 56668 |
 | 21 Transport | 81.4% | 12.8% | 230 |
 
 Typical minutes late = observation-weighted average of each hourly sample's median delay. Routes need 30 measured trips to appear. Source: DfT Bus Open Data Service (OGL v3.0).
