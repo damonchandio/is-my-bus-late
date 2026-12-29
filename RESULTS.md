@@ -1,6 +1,6 @@
 # Is my bus late? West Yorkshire
 
-893 hourly samples between 2026-10-28 and 2026-12-29, 14,722,666 measurements at stops, 765,376 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
+894 hourly samples between 2026-10-28 and 2026-12-29, 14,722,666 measurements at stops, 765,376 bus trips. On time = within 1 minute early to 5 minutes late at the stop.
 
 ## The 15 latest routes
 
@@ -34,8 +34,8 @@
 | C39 | Team Pennine | -0.6 | 8.2% | 45.0% | 46.9% | 48 |
 | PR2 | First Leeds | -0.5 | 6.0% | 44.7% | 49.3% | 1972 |
 | 37 | York Pullman | -0.1 | 11.9% | 27.7% | 60.5% | 145 |
-| 208 | Stagecoach Yorkshire | 0.1 | 20.7% | 46.7% | 32.6% | 196 |
 | 42 | First Leeds | 0.1 | 7.9% | 30.4% | 61.7% | 8005 |
+| K78 | Team Pennine | 0.1 | 10.1% | 42.3% | 47.6% | 42 |
 
 ## By operator
 
@@ -58,8 +58,8 @@
 | Stagecoach Yorkshire | 58.4% | 25.6% | 48481 |
 | TLC Travel | 59.4% | 28.4% | 22604 |
 | East Yorkshire | 59.8% | 28.2% | 18059 |
-| The Burnley Bus Company | 60.0% | 29.1% | 4627 |
 | Station Coaches | 60.0% | 13.2% | 992 |
+| The Burnley Bus Company | 60.0% | 29.1% | 4627 |
 | First South Yorkshire | 62.4% | 33.4% | 4739 |
 | First Leeds | 62.6% | 19.4% | 201490 |
 | First Halifax | 62.9% | 25.9% | 52816 |
