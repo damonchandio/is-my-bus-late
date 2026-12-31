@@ -1,0 +1,11 @@
+route,operator,n,trips,delay_sum,n_over5,n_early,n_ontime,run_median
+D1,Team Pennine,1,1,288.0,0,0,1,288.0
+840,Coastliner,3,1,197.0,0,0,3,78.0
+M6,The Burnley Bus Company,2,1,232.0,0,0,2,116.0
+36,The Harrogate Bus Company,7,2,1793.0,2,0,5,247.0
+K7,The Keighley Bus Company,4,1,-129.0,0,2,2,-36.0
+60,The Keighley Bus Company,19,3,712.0,0,1,18,30.0
+67,The Keighley Bus Company,5,1,116.0,0,0,5,5.0
+184,Bee Network,15,3,2380.0,5,3,7,125.0
+62,The Keighley Bus Company,20,2,15.0,0,6,14,40.0
+662,The Keighley Bus Company,15,2,2276.0,3,0,12,126.0
